@@ -1,0 +1,50 @@
+{
+  "best": "LogisticRegression",
+  "version": "LogisticRegression-20261120",
+  "n_rows": 400,
+  "positive_rate": 0.18,
+  "results": {
+    "LogisticRegression": {
+      "roc_auc": 0.8394,
+      "accuracy": 0.86,
+      "f1": 0.5,
+      "confusion_matrix": [
+        [
+          79,
+          3
+        ],
+        [
+          11,
+          7
+        ]
+      ]
+    },
+    "RandomForest": {
+      "roc_auc": 0.8008,
+      "accuracy": 0.85,
+      "f1": 0.5161,
+      "confusion_matrix": [
+        [
+          77,
+          5
+        ],
+        [
+          10,
+          8
+        ]
+      ]
+    }
+  },
+  "importance": {
+    "age": 0.27370312855280904,
+    "bmi": 0.2474250767173153,
+    "systolic": 0.643902781688603,
+    "diastolic": 0.07314929639503878,
+    "heart_rate": 0.18153344480213646,
+    "glucose": 0.7041404936373147,
+    "cholesterol": 0.08319861852862319,
+    "smoker": 0.2926396460500163,
+    "n_conditions": 0.48835209635685034,
+    "n_admissions": 0.2750366040551147
+  }
+}
